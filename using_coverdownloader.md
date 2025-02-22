@@ -2,7 +2,7 @@
 
 <h3>Cover Downloader</h3>
 
-![image8](https://github.com/filochard/guayadeque/blob/master/images/image8.png)
+![image8](https://github.com/thothix/guayadeque/blob/master/images/image8.png)
 
 <p>From Albums context menu or from the Songs Editor you can invoke the Cover Editor to search the album cover on the Web. In the Cover Editor you can redefine the name of the artist or the album name to make refine the search. You can select from different online cover search engines like <b>Google</b>, <b>Last.fm</b>, <b>Amazon</b> or <b>Discogs</b>. The best one is usually <b>Google</b>.</p>
 
