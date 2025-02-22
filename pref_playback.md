@@ -2,7 +2,7 @@
 
 <h3>Playback</h3>
 
-![image17](https://github.com/filochard/guayadeque/blob/master/images/image17.png)
+![image17](https://github.com/thothix/guayadeque/blob/master/images/image17.png)
 
 <p>You can enable the option '<b>Play random track/album when playlist is empty</b>' to randomly add tracks to the playing queue when it is empty and you press Play, or when Guayadeque reaches its end. You can select if you want Guayadeque to add individual tracks or complete albums.</p>
 <p>If the option '<b>Delete played tracks from playlist</b>' is checked, once a track is played it will be removed from the Now Playing list.</p>
