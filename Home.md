@@ -1,6 +1,6 @@
 <h1> Guayadeque, The Linux Media Player </h1>
 
-![image10](https://github.com/filochard/guayadeque/blob/master/images/image10.png)
+![image10](https://github.com/thothix/guayadeque/blob/master/images/image10.png)
 
 <p>Guayadeque is a music management program designed for all music enthusiasts. It is Full Featured Linux media player that can easily manage large collections and uses the Gstreamer media framework.</p>
 
