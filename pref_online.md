@@ -2,7 +2,7 @@
 
 <h3>Online</h3>
 
-![image40](https://github.com/thothix/guayadeque/blob/master/images/image40.png)
+![image40](./images/image40.png)
 
 <p>Here you can specify filters for the online services requests like cover search. This way you can make better search and get the proper results.</p>
 

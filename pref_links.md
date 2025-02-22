@@ -4,7 +4,7 @@
 
 <h3>Links</h3>
 
-![image39](https://github.com/thothix/guayadeque/blob/master/images/image39.png)
+![image39](./images/image39.png)
 <p>This is one of the most interesting features this program has. It allow to search online for information about artists, albums or tracks. You can specify any links you want. Take in mind that the <b>{lang}</b> is replaced by the language you have configured in Online Preferences and the <b>{text}</b> is replaced with the info you are looking for, an artist, album, track, etc.</p>
 
 <p>You can sort the links in the way you want them to appear in the contextual menu.</p>

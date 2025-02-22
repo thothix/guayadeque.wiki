@@ -2,7 +2,7 @@
 
 <h3>Label Editor</h3>
 
-![image3](https://github.com/thothix/guayadeque/blob/master/images/image3.png)
+![image3](./images/image3.png)
 
 <p>Labels are general purpose tags that allow you to filter your collection in a very flexible way. A label is like the genre of a track but you can set as many labels as you want to any track, album or artist. For example you can have labels for Live Music, Female Singer, Ballad, Oldies, Favourites, 80s, ... You can have a track with all those labels.</p>
 

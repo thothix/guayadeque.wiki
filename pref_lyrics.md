@@ -2,7 +2,7 @@
 
 <h3>Lyrics</h3>
 
-![image18](https://github.com/thothix/guayadeque/blob/master/images/image18.png)
+![image18](./images/image18.png)
 <p>You can configure how the lyrics are aligned in the lyrics panel.</p>
 
 <p>Guayadeque allows you to save the lyrics embedded into the audio files and as text files in the folder you select, following the structure Artist/TrackName.lyric.

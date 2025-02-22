@@ -2,7 +2,7 @@
 
 <h3>Track Editor</h3>
 
-![image21](https://github.com/filochard/guayadeque/blob/master/images/image21.png)
+![image21](./images/image21.png)
 
 <p>Guayadeque powerful editor has five different tabs:</p>
 

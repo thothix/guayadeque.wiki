@@ -2,7 +2,7 @@
 
 <h3>Commands</h3>
 
-![image31](https://github.com/thothix/guayadeque/blob/master/images/image31.png)
+![image31](./images/image31.png)
 <p>Here you can specify the commands you can run related to the music items you have selected. For example the ones that comes by default opens a nautilus browser showing the items you have selected. Open for recording as Audio cd or as Data cd the tracks you have selected, open a terminal in the directory where the tracks are, etc</p>
 
 <p>You can specify all the commands you want. The data you can pass to the commands are:</p>

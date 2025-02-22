@@ -2,7 +2,7 @@
 
 <h3>Player Filters</h3>
 
-![image43](https://github.com/thothix/guayadeque/blob/master/images/image43.png)
+![image43](./images/image43.png)
 
 <p>this filters panel appears at the bottom of the playing list</p>
 <p>The use of <b>filters</b> along with the <b>Smart Play Mode</b> is one of the most powerful features in Guayadeque. The <b>Smart Play Mode</b> chooses tracks according to the ones you have in your Now Playing List. The way it chooses them is defined by rules of similarity: similar track and similar artist. It uses Last.fm extensive database for this. With the Deny and Allow filter you can further characterize the music as these filters are your own playlists (dynamic or static). You could -for example- allow only Jazz music and deny tracks played more than twice in the last 3 weeks. As the way you define your own playlists can be extremely flexible you could be highly creative in producing your own streams...</p>

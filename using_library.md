@@ -2,7 +2,7 @@
 
 <h3>Library</h3>
 
-![image22](https://github.com/thothix/guayadeque/blob/master/images/image22.png)
+![image22](./images/image22.png)
 
 <p>The Library is the place where you can access all your music collection. This will be organized  according to the  tags applied to the files. The main Library frame is composed of smaller windows that function as filters: Search, Label, Genre, Artist, Album Artist, Composer, Album, Rating, Year and Play Count. You can have as many or as few opened as you like. From any of these windows you can drag-and-drop, double click, or choose a contextual action for the elements selected.</p>
 

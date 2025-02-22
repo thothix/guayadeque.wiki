@@ -2,7 +2,7 @@
 
 <h3>Last.fm</h3>
 
-![image41](https://github.com/thothix/guayadeque/blob/master/images/image41.png)
+![image41](./images/image41.png)
 
 <p>This panel shows relevant information of the current playing track taken from the <a href="http://last.fm">last.fm</a> website. You can access to a biography of the artist, his top albums, top tracks, etc</p>
 <p>This can be used easily to discover new music as shows albums that you may be missing. Also shows artists that are similar to the one you are listening so if that other artist is similar likely you will like it too.</p>

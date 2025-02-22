@@ -2,7 +2,7 @@
 
 <h3>Playlists</h3>
 
-![image16](https://github.com/thothix/guayadeque/blob/master/images/image16.png)
+![image16](./images/image16.png)
 
 <p>Guayadeque supports the creation of static and dynamic playlists.</p>
 

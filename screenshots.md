@@ -8,19 +8,19 @@
 <br/>
 <br/>
 
-![Guayadeque.Screenshot_Albumbrowser](https://github.com/thothix/guayadeque/blob/master/images/Guayadeque.Screenshot_Albumbrowser.png)
+![Guayadeque.Screenshot_Albumbrowser](./images/Guayadeque.Screenshot_Albumbrowser.png)
 <br/>
 <p> Guayadeque Album Browser </p>
 <br/>
 <br/>
 
-![Guayadeque.Screenshot_Treeview](https://github.com/thothix/guayadeque/blob/master/images/Guayadeque.Screenshot_Treeview.png)
+![Guayadeque.Screenshot_Treeview](./images/Guayadeque.Screenshot_Treeview.png)
 <br/>
 <p> Guayadeque Treeview </p>
 <br/>
 <br/>
 
-![Guayadeque.Screenshot_Playlists](https://github.com/thothix/guayadeque/blob/master/images/Guayadeque.Screenshot_Playlists.png)
+![Guayadeque.Screenshot_Playlists](./images/Guayadeque.Screenshot_Playlists.png)
 <br/>
 <p> Guayadeque Playlist </p>
 <br/>

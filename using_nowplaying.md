@@ -2,12 +2,12 @@
 
 <h3>Now Playing Playlist</h3>
 
-![image28](https://github.com/thothix/guayadeque/blob/master/images/image28.png)
+![image28](./images/image28.png)
 
 <p>The <b>Now Playing Playlist</b> shows what tracks are going to be played. In the title you can see the current track position and the total number of tracks. You can rearrange the tracks and move a selected one to the desired position by using the <b>green arrows</b>, you can remove a selected track with the <b>"-"</b> button. You can shuffle the list with the <b>"crossed arrows"</b> button. And you can clean the playing list with the <b>yellow brush</b>. You can rate any track by clicking in the rating stars. </p>
 <p>If you Right click on it you can see the contextual menu</p> 
 
-![image35](https://github.com/thothix/guayadeque/blob/master/images/image35.png)
+![image35](./images/image35.png)
 
 <p>from where you can...</p>
 <b>Edit Songs</b> will open the selected songs in the track editor

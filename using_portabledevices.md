@@ -8,7 +8,7 @@
 
 <p>If you select it to open it will show a library like pane with the same features but from where you can access the properties. To access the Properties of the device you need to right click on the device pane and go to <b>Portable Media Device -> Properties</b> that will bring you a properties editor like</p>
 
-![image23](https://github.com/filochard/guayadeque/blob/master/images/image23.png)
+![image23](./images/image23.png)
 
 <br>
 <p>Here you can specify the pattern you want to use when copying the files to the device using the same elements as in the <b>Copy to</b> options in preferences. You can specify the folder or folders where the music is located. Which audio formats your device support so Guayadeque can know when the files needs transcoding and what format is your preferred one for the transcoding.</p>
@@ -29,13 +29,13 @@
 <br>
 <p>When transcoding is set to always it will transcode the same format only when the quality of the files being transferred are higher quality than the quality you have set in the device properties.</p>
 
-![image42](https://github.com/filochard/guayadeque/blob/master/images/image42.png)
+![image42](./images/image42.png)
 <br>
 <p>For the playlists you can specify the ‘<b>Playlist Folder</b>’ where the playlists will be stored and the playlist formats supported by your device.</p>
 
 <h4>Note: At this point this feature is not supported</h4>
 
-![image26](https://github.com/filochard/guayadeque/blob/master/images/image26.png)
+![image26](./images/image26.png)
 
 <br>
 <p>Here you can specify the formats</p>
