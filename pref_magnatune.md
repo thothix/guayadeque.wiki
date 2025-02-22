@@ -2,7 +2,7 @@
 
 <h3>Magnatune</h3>
 
-![image24](https://github.com/filochard/guayadeque/blob/master/images/image24.png)
+![image24](https://github.com/thothix/guayadeque/blob/master/images/image24.png)
 <p> Here you can select which genres you want to browse thought the <b>Magnatune</b> panel.</p>
 
 <p>Also you can specify the format of the listening streams.</p>
