@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 <h3>General</h3>
 
-![image36](https://github.com/filochard/guayadeque/blob/master/images/image36.png)
+![image36](https://github.com/thothix/guayadeque/blob/master/images/image36.png)
 
 <p><b>Load default layouts</b> is a way to reset the layout to the initial values as sometimes you end with panels or controls in a position you can' t recover.</p>
 
