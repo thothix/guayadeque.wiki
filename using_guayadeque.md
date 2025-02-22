@@ -7,11 +7,11 @@
 
 <p>The first thing you will want to do is find your preferred layout. Guayadeque allows you to re-arrange all the elements to fit your needs. You can drag and drop pretty much any of the User Interface elements. This allows you -for example- to have it configured like this</p><br>
 
-![image33](https://github.com/filochard/guayadeque/blob/master/images/image33.png)
+![image33](https://github.com/thothix/guayadeque/blob/master/images/image33.png)
 
 <p>or this</p><br>
 
-![image32](https://github.com/filochard/guayadeque/blob/master/images/image32.png)
+![image32](https://github.com/thothix/guayadeque/blob/master/images/image32.png)
 
 <br>
 <p>You can  enable or disable most of the interface elements from the View menu. If -for example- you want to show the Vumeter you can do this by checking the option <b>View > Vumeter</b> or to hide it by unchecking it. The same goes for the <b>Player Filters</b> window or the <b>Now Playing play list</b>, the <b>Library</b>, <b>Radio</b>, ...</p>
