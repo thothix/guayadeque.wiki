@@ -8,7 +8,7 @@
 <br/>
 <br/>
 
-![Guayadeque.Screenshot_Albumbrowser](./images/Guayadeque.Screenshot_Albumbrowser.png)
+![Guayadeque.Screenshot_Albumbrowser](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Albumbrowser.png)
 <br/>
 <p> Guayadeque Album Browser </p>
 <br/>
