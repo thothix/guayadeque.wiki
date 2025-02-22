@@ -1,4 +1,4 @@
-<h2> Pdf Manual </h2>
+<h2> PDF Manual </h2>
 You can download the old manual (v0.47) in pdf format. Find it <a href="./files/Guayadeque.Manual.pdf"><b>here</b></a>.
 
 <a name="MainTitle"></a><h1>Guayadeque Music Player Manual</h1>

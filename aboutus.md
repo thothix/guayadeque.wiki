@@ -7,8 +7,8 @@ Guayadeque is, beside a Linux Music Player, a ravine on the Canary island in Gra
 
 <h2> The Team </h2>
 <ul>
-  <li> anonbeat - Webmaster, First Lead Developer</li>
-  <li> thothix - New Lead Developer since end of 2024</li>
+  <li> thothix - New Lead Developer since september 2024</li>
+  <li> anonbeat - Webmaster, Author and First Lead Developer until september 2023</li>
   <li> Everyone that contributes and uses Guayadeque </li>
 </ul>
 
@@ -16,21 +16,18 @@ Guayadeque is, beside a Linux Music Player, a ravine on the Canary island in Gra
 Guayadeque is a part of the FOSS movement, we respect and acknowledge every contribution to this movement, even if it consists of different ideas and pathways to achieve common goals. With that said, guayadeque would like to thank the giants that make the media player you've grown to love possible
 <br>
 <ul>
-<li> <a href="http://www.ubuntu.com/">http://www.ubuntu.com/</a> A linux distribution.    </li>
+<li> <a href=https://linuxmint.com//">https://linuxmint.com//</a> - A Linux distribution.</li>
 
 <li> <a href="http://www.mozilla.org/">http://www.mozilla.org/</a> - Projects include Firefox and Thunderbird   </li>
 
-<li> <a href="http://www.gnome.org/">http://www.gnome.org/</a> - The Gnome Desktop Enviroment and project.    </li>
-
-<li> <a href="http://www.vanillaforums.com">http://www.vanillaforums.com</a> Vanilla Forums - An open source forums software</li>
 <li> <a href="http://www.phpbb.com">http://www.phpbb.com</a> phpBB Forums - An open source forums software</li>
 
 <li> <a href="http://www.wxwidgets.org/">http://www.wxwidgets.org/</a> - wxWidgets - Cross Platform GUI Library. </li>
 
-<li> <a href="http://www.sqlite.org/">http://www.sqlite.org/</a> - SQLite </li>
-
 <li> <a href="http://gstreamer.freedesktop.org/">http://gstreamer.freedesktop.org/</a> - GStreamer - Open source multimedia framework </li>
 
-<li> <a href="http://www.linux.org/">http://www.linux.org/</a> - Linux - essential to guayadeque</li>
+<li> <a href="http://www.sqlite.org/">http://www.sqlite.org/</a> - SQLite </li>
+
+<li> <a href="http://www.linux.org/">http://www.linux.org/</a> - Linux - essential to Guayadeque</li>
 <br>
 </ul>
