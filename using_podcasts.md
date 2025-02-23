@@ -14,7 +14,6 @@
 <p>Once you have selected one channel to add you will edit the Channel Properties. You can specify how Guayadeque will download the episodes for you. You can specify Manually, Only  if Contains or Always.</p>
 <p>Also you can control if Guayadeque can automatically remove episodes from this channel.</p>
 
-<br>
 <p>Warning: As some channels can eat a lot of disk space, we recommend to avoid the use of "Download Everything". Use preferably "Download manually", unless you know what you are doing, otherwise you can run out of disk space</p>
 
 ![image7](./images/image7.png)
