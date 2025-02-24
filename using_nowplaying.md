@@ -25,4 +25,6 @@
 <b>Commands</b> allow to select the command you have configured in preferences
 
 <br>
+
+<h3><a href="./using_savetoplaylist"> Save to Playlist</a></h3>
 <h3><a href="./using_playerfilters">Player Filters</a></h3>
