@@ -6,18 +6,15 @@
 
 <p> Guayadeque Library </p>
 <br/>
-<br/>
 
 ![Guayadeque.Screenshot_Albumbrowser](./images/Guayadeque.Screenshot_Albumbrowser.png)
 <br/>
 <p> Guayadeque Album Browser </p>
 <br/>
-<br/>
 
 ![Guayadeque.Screenshot_Treeview](./images/Guayadeque.Screenshot_Treeview.png)
 <br/>
 <p> Guayadeque Treeview </p>
-<br/>
 <br/>
 
 ![Guayadeque.Screenshot_Playlists](./images/Guayadeque.Screenshot_Playlists.png)
@@ -25,3 +22,5 @@
 <p> Guayadeque Playlist </p>
 <br/>
 
+<h3><a href="using_library"> Back to Library</a></h3>
+<h3><a href="Home"> Back to Home</a></h3>
