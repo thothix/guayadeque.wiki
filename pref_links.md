@@ -11,20 +11,6 @@
 
 <p>For example in the Last.fm panel you can select the suggest artists or albums and ask for them in Wikipedia, Google, or any other link you have added... Select yourself the options.</p>
 
-<p>For example you can add to the default links the next ones:</p>
-
-<pre><b>ThePirateBay</b>
-http://thepiratebay.org/s/?q={text}&all=on&page=0&orderby=3</pre>
-
-<pre><b>MiniNova</b>
-http://www.mininova.org/search/?search={text}</pre>
-
-<pre><b>Demonoid</b>
-http://www.demonoid.com/files/?category=2&subcategory=All&quality=All&seeded=0&external=2&query={text}&uid=0&sort=</pre>
-
-<pre><b>AvaxHome</b>
-http://avaxsearch.com/avaxhome_search?q={text}&a=&c=2&l=&sort_by=date_desc&commit=Search</pre>
-
 <h3>How to add your own links</a></h3>
 
 If you want to know how to include your own search engines here is how. As an example we'll use 7digital

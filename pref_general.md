@@ -9,4 +9,4 @@
 
 <p><b>Drop files clears play list</b> must be selected if you want to clear the Now Playing list when you drop files from the file navigator, from another program or from the library panel, so that you get only the new tracks. The default behavior is to insert the tracks in the position you drop them.</p>
 <br>
-<h3><a href="./pref_library">Library</a></h3>
+<h3><a href="./pref_view">View</a></h3>
