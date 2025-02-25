@@ -49,7 +49,7 @@ This page lists the many features of Guayadeque.
 <li>AAC</li>
 <li>AIFF</li>
 <li>ASF</li>
-<li>wWV/li>
+<li>WV</li>
 <li>MPC</li>
 <li>APE</li>
 <li>TTA</li>
