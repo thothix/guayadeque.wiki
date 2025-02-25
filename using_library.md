@@ -13,5 +13,4 @@ From left to right : - Library content, - Albums Covers Browser, - Treeview, - P
 <br>
 
 <h3><a href="screenshots"> Screenshots</a></h3>
-
 <h3><a href="./using_radio">Radio</a></h3>

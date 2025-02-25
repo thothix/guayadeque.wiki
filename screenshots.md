@@ -7,18 +7,21 @@
 <p> Guayadeque Library </p>
 <br/>
 
+
 ![Guayadeque.Screenshot_Albumbrowser](./images/Guayadeque.Screenshot_Albumbrowser.png)
-<br/>
+
 <p> Guayadeque Album Browser </p>
 <br/>
 
+
 ![Guayadeque.Screenshot_Treeview](./images/Guayadeque.Screenshot_Treeview.png)
-<br/>
+
 <p> Guayadeque Treeview </p>
 <br/>
 
+
 ![Guayadeque.Screenshot_Playlists](./images/Guayadeque.Screenshot_Playlists.png)
-<br/>
+
 <p> Guayadeque Playlist </p>
 <br/>
 
