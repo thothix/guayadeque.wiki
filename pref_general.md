@@ -3,7 +3,9 @@
 
 ![image36](./images/image36.png)
 
-<p><b>Activate system tray icon</b> When this icon is in the system tray, it allows to start again  Guayadeque immediately.</p>
+<p><b>Activate system tray icon</b> This allows to validate the <b>Close minimizes to system tray icon</b> option and then to display the Guayadeque icon in the system tray... 
+so that when Guayadeque has been closed, clicking on this icon starts Guayadeque immediately.</p>
+
 
 <p><b>Load default layouts</b> is a way to reset the layout to the initial values as sometimes you end with panels or controls in a position you can' t recover.</p>
 
