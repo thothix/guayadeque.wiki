@@ -3,6 +3,8 @@
 
 ![image36](./images/image36.png)
 
+<p><b>Activate system tray icon</b> When this icon is in the system tray, it allows to start again  Guayadeque immediately.</p>
+
 <p><b>Load default layouts</b> is a way to reset the layout to the initial values as sometimes you end with panels or controls in a position you can' t recover.</p>
 
 <p><b>Enqueue as default action</b> allows you to define the behavior of double clicking elements in the library, album browser, play list, etc. The default is to replace the current playing tracks, but with this option you can add the tracks at the end of the playing queue.</p>
