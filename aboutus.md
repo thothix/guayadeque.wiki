@@ -16,17 +16,15 @@ Guayadeque is, beside a Linux Music Player, a ravine on the Canary island in Gra
 Guayadeque is a part of the FOSS movement, we respect and acknowledge every contribution to this movement, even if it consists of different ideas and pathways to achieve common goals. With that said, guayadeque would like to thank the giants that make the media player you've grown to love possible
 <br>
 <ul>
-<li> <a href=https://linuxmint.com//">https://linuxmint.com//</a> - A Linux distribution.</li>
-
-<li> <a href="http://www.mozilla.org/">http://www.mozilla.org/</a> - Projects include Firefox and Thunderbird   </li>
-
-<li> <a href="http://www.phpbb.com">http://www.phpbb.com</a> phpBB Forums - An open source forums software</li>
+<li> <a href=https://www.debian.org/">https://www.debian.org/</a> - A Linux distribution.</li>
 
 <li> <a href="http://www.wxwidgets.org/">http://www.wxwidgets.org/</a> - wxWidgets - Cross Platform GUI Library. </li>
 
 <li> <a href="http://gstreamer.freedesktop.org/">http://gstreamer.freedesktop.org/</a> - GStreamer - Open source multimedia framework </li>
 
 <li> <a href="http://www.sqlite.org/">http://www.sqlite.org/</a> - SQLite </li>
+
+<li> <a href="http://www.phpbb.com">http://www.phpbb.com</a> phpBB Forums - An open source forums software</li>
 
 <li> <a href="http://www.linux.org/">http://www.linux.org/</a> - Linux - essential to Guayadeque</li>
 <br>
