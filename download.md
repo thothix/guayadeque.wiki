@@ -1,8 +1,7 @@
 <h2>Get Guayadeque</h2>
 
 
-You can visit the development page at <a href="https://github.com/thothix/guayadeque">github</a>
-
+You can visit the releases page at <a href="https://github.com/thothix/guayadeque/releases/latest">Github</a>
 <br>
 
 For install instructions please see the <a href="./installing"><b>Guayadeque Manual</b></a>
