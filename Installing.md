@@ -105,14 +105,14 @@ Installation as above by:
 <pre>emerge -av guayadeque</pre>
 For IPod support add the appropriate useflag before emerging:
 <pre>echo "media-sound/guayadeque ipod" >> /etc/portage/package.use</pre>
-<br>
-<a name="InstallMAG"></a><h3>Installing in Mageia</h3>
-<p>Go to the package manager & install</p>
 
-<a name="InstallFEDORA"></a><h3>Installing in Fedora Linux :</h3>
-<p>Guayadeque is  available in the Fedora repositories. .</p>
+<a name="InstallMAG"></a><h3>Installing in Mageia:</h3>
+<p>Go to the package manager & install.</p>
 
-<a name="InstallOpenSuse"></a><h3>Installing in OpenSuse Linux :</h3>
-<p>Guayadeque is  available in the OpenSuse repositories. .</p>
+<a name="InstallFEDORA"></a><h3>Installing in Fedora Linux:</h3>
+<p>Guayadeque is  available in the Fedora repositories.</p>
+
+<a name="InstallOpenSuse"></a><h3>Installing in OpenSuse Linux:</h3>
+<p>Guayadeque is  available in the OpenSuse repositories.</p>
 <br>
 <p>Now we have Guayadeque built and installed in our system. To start it go to <strong>Applications > Sound &amp; Video > Guayadeque Music Player</strong>.</p>
