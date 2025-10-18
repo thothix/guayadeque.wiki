@@ -7,17 +7,17 @@
 <p>Some of Guayadeque Features</p>
 
 * Play MP3, Ogg, Opus, FLAC, WAV, WMA, MP4, AAC, AIFF, ASF, WV, MPC, APE, TrueAudio, DSF.
-* Configurable crossfader engine
-* Configurable Silence detector to avoid listening to silence between tracks
-* Read and write tags in all supported formats
-* Allow to catalogue your music using labels. Any track, artist or album can have as many labels you want
-* Smart play mode that add tracks that fit your music taste using the tracks currently in playlist
-* Ability to download covers automatically or manually
-* Suggest music using last.fm service
+* Configurable crossfader engine.
+* Configurable Silence detector to avoid listening to silence between tracks.
+* Read and write tags in all supported formats.
+* Allow to catalogue your music using labels. Any track, artist or album can have as many labels you want.
+* Smart play mode that add tracks that fit your music taste using the tracks currently in playlist.
+* Ability to download covers automatically or manually.
+* Suggest music using last.fm service.
 * Allow fast access to any music file by genre, artist, album.
-* Play and record shoutcast radios
-* Play and rip audio cds
-* ...And many more
+* Play and record shoutcast radios.
+* Play and rip audio cds.
+* ...And many more.
 
 For a full list of features, please see our <a href="./features">Features Page</a>
 
