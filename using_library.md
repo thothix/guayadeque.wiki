@@ -12,7 +12,8 @@
 
 ![image63](./images/image63.png)
 
-<p>If in Preferences you have Enqueue as Default Action then pressing Enter will enqueue the search results. If you have Play as Default Action then Enter will start playing your results. This functionality can be disabled adding manually to your configuration file (~/.guayadeque/guayadeque.conf) the entry <b>TextSearchEnterRelax=1</b> into the <b>General</b> section.</p>
+<p>If in Preferences you have Enqueue as Default Action then pressing Enter will enqueue the search results. </p>
+<p>If you have Play as Default Action then Enter will start playing your results. This functionality can be disabled adding manually to your configuration file (~/.guayadeque/guayadeque.conf) the entry <b>TextSearchEnterRelax=1</b> into the <b>General</b> section.</p>
 
 These buttons ![imagebuttons](./images/imagebuttons.png) allow to choose the display inside the Library<br>
 From left to right : - Library content, - Albums Covers Browser, - Treeview, - Playlists
