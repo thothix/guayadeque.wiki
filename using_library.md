@@ -7,7 +7,7 @@
 <p>The Library is the place where you can access all your music collection. This will be organized  according to the  tags applied to the files. The main Library frame is composed of smaller windows that function as filters: Search, Label, Genre, Artist, Album Artist, Composer, Album, Rating, Year and Play Count. You can have as many or as few opened as you like. From any of these windows you can drag-and-drop, double click, or choose a contextual action for the elements selected.</p>
 
 <p>Use the Search Box to look for anything in your Library. Guayadeque will start searching as soon as you stop typing.unless you have marked the "Instant text search" box in Guayadeque Preferences/General</p>
- <h3><a href="./pref_general"</a></h3>
+ <h3><a href="./pref_general"> General</a></h3>
 <p> NB a button in the right end of the search bar allows now to allow search ignoring accented characters</p>
 
 ![image63](./images/image63.png)
