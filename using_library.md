@@ -8,7 +8,7 @@
 
 <p>Use the Search Box to look for anything in your Library. Guayadeque will start searching as soon as you stop typing, unless you have marked the "Instant text search" check box in Preferences/General</>
 
-<p> NB a button in the right end of the search bar allows now to allow search ignoring accented characters</p>
+<p> NB marking the checkbox in the right end of the search bar allows a search ignoring accented characters</p>
 
 ![image63](./images/image63.png)
 
