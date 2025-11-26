@@ -6,13 +6,13 @@
 
 <p>The Library is the place where you can access all your music collection. This will be organized  according to the  tags applied to the files. The main Library frame is composed of smaller windows that function as filters: Search, Label, Genre, Artist, Album Artist, Composer, Album, Rating, Year and Play Count. You can have as many or as few opened as you like. From any of these windows you can drag-and-drop, double click, or choose a contextual action for the elements selected.</p>
 
-<p>Use the Search Box to look for anything in your Library. Guayadeque will start searching as soon as you stop typing, unless you have marked the "Instant text search" check box in Preferences/General</>
+<p>Use the Search Box to look for anything in your Library. Guayadeque will start searching as soon as you stop typing, unless you have marked the "Instant text search" check box in Preferences</>
 
 <p> NB marking the checkbox in the right end of the search bar allows a search ignoring accented characters</p>
 
 ![image63](./images/image63.png)
 
-<p>If in Preferences/General you have Enqueue  as Default Action then pressing Enter will enqueue the search results. If you have Play as Default Action then Enter will start playing your results. This functionality can be disabled adding to your configuration the entry <b>TextSearchEnterRelax=1</b> into the <b>General</b> section.</p>
+<p>If in Preferences you have Enqueue as Default Action then pressing Enter will enqueue the search results. If you have Play as Default Action then Enter will start playing your results. This functionality can be disabled adding to your configuration the entry <b>TextSearchEnterRelax=1</b> into the <b>General</b> section.</p>
 
 These buttons ![imagebuttons](./images/imagebuttons.png) allow to choose the display inside the Library<br>
 From left to right : - Library content, - Albums Covers Browser, - Treeview, - Playlists
