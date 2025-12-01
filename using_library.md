@@ -8,7 +8,7 @@
 
 <p>Use the Search Box to look for anything in your Library. Guayadeque will start searching as soon as you type... unless you have unmarked the <b>"Instant text search"</b> checkbox in Preferences. In this case the search starts when you use the keyboard Enter key after having typed your text.</p>
 
-<p>NB marking the checkbox in the right end of the search bar allows a search ignoring accented characters, in other words, it removes the accents from both the search text and the songs data before compare them, so accented characters will match non accented characters.
+<p>NB marking the checkbox in the right end of the search bar allows a search ignoring accented characters, in other words, it removes the accents from both the search text and the songs data before compare them, so accented characters will match non accented characters (new in v0.7.3).
 </p>
 
 ![image63](./images/image63.png)
