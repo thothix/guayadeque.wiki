@@ -33,6 +33,6 @@ To get Guayadeque, visit our <a href="./download">Download Page</a>
 <br>
 
 <h2> Other Links </h2>
-Some other pages that may interest you.
-<a href="./aboutus">About Us</a>, <a href="./development">Development</a>, <a href="./screenshots">Screen Shots</a>,<br>
+Some other pages that may interest you:
+<a href="./aboutus">About Us</a>, <a href="./development">Development</a>, <a href="./screenshots">Screen Shots</a>, 
 Wikipedia <a href="https://en.wikipedia.org/wiki/Guayadeque_Music_Player">English</a>, <a href="https://de.wikipedia.org/wiki/">German</a>
