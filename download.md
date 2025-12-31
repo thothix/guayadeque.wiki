@@ -4,7 +4,7 @@
 You can visit the releases page at <a href="https://github.com/thothix/guayadeque/releases/latest">Github</a>
 <br>
 
-For install instructions please see the <a href="./installing"><b>Guayadeque Manual</b></a>
+For install instructions please see the <a href="./installing"><b>Guayadeque Installation</b></a> in the Manual
 
 <h4>If you know of packages for other distributions and want them to appear here please open an issue so we can add it. Thanks.</h4>
 
