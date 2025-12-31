@@ -6,7 +6,6 @@
 
 <ul>
   <li><a href="./manual">Guayadeque Music Player Manual</a></li>
-  <li><a href="./manual#TableOfContent">Table of Contents</a></li>
   <li>Installing Guayadeque
     <ul>
       <li><a href="#InstallGIT">Installing from git</a></li>
