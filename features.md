@@ -3,7 +3,7 @@
 This page lists the many features of Guayadeque.
 
 <ul>
-    <li>Play MP3, Ogg, Opus, FLAC, WAV, WMA, ASF, AIFF, MP4, AAC, WV (WavPack), MPC (Musepack Audio), APE (Monkey's Audio), TrueAudio, DSF</li>
+    <li>Play MP3, Ogg, Opus, FLAC, WAV, WMA, ASF, AIFF, MP4, AAC, WV (WavPack), MPC (Musepack Audio), APE (Monkey's Audio), TrueAudio</li>
     <li>Read and write tags in almost all supported formats</li>
     <li>Smart play mode that add tracks that fit your music taste using the tracks currently in play list</li>
     <li>Allow to catalogue your music using labels. Any track, artist or album can have as many labels you want</li>
