@@ -5,7 +5,7 @@
 </strong>
 
 <ul>
-  <li><a href="./manual">GUAYADEQUE MUSIC PLAYER</a></li>
+  <li><a href="./manual">Guayadeque Music Player Manual</a></li>
   <li><a href="./manual#TableOfContent">Table of Contents</a></li>
   <li>Installing Guayadeque
     <ul>
