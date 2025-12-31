@@ -53,7 +53,6 @@ This page lists the many features of Guayadeque.
 <li>MPC</li>
 <li>APE</li>
 <li>TTA</li>
-<li>DSF</li>
 </ul>
 <br>
 <h2>Supported Playlist Types</h2>
